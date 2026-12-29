@@ -1,0 +1,10 @@
+node_modules
+.next
+.npm-cache
+reports
+test-results
+playwright-report
+package-lock.json
+*.zip
+*.woff2
+*.tsbuildinfo

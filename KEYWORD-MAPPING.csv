@@ -1,0 +1,21 @@
+keyword,intent,page
+compare auto insurance quotes,auto comparison,/auto-insurance/
+car insurance quotes comparison,auto comparison,/auto-insurance/
+cheap car insurance quotes,coverage and price comparison,/auto-insurance/
+car insurance wichita ks,Wichita coverage comparison,/auto-insurance/kansas/wichita/
+cheap car insurance wichita ks,Wichita coverage comparison,/auto-insurance/kansas/wichita/
+auto insurance brownsville tx,Brownsville coverage comparison,/auto-insurance/texas/brownsville/
+car insurance fort collins,Fort Collins coverage comparison,/auto-insurance/colorado/fort-collins/
+auto insurance fort collins,Fort Collins coverage comparison,/auto-insurance/colorado/fort-collins/
+car insurance peoria il,Peoria coverage comparison,/auto-insurance/illinois/peoria/
+auto insurance laredo tx,Laredo coverage comparison,/auto-insurance/texas/laredo/
+cheap car insurance tulsa,Tulsa coverage comparison,/auto-insurance/oklahoma/tulsa/
+cheap auto insurance tulsa,Tulsa coverage comparison,/auto-insurance/oklahoma/tulsa/
+home insurance spring tx,Spring homeowners coverage,/home-insurance/texas/spring/
+home insurance colorado springs,Colorado Springs homeowners coverage,/home-insurance/colorado/colorado-springs/
+homeowners insurance quote,homeowners comparison,/home-insurance/
+Toyota Camry insurance cost,model-specific coverage,/auto-insurance/vehicles/toyota/camry/
+Honda Civic insurance cost,model-specific coverage,/auto-insurance/vehicles/honda/civic/
+Ford F150 insurance cost,model-specific coverage,/auto-insurance/vehicles/ford/f150/
+insurance premium calculator,premium change arithmetic,/tools/premium-increase-calculator/
+how to compare car insurance quotes,educational comparison process,/guides/compare-car-insurance-quotes/
