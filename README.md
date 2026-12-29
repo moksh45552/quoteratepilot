@@ -1,6 +1,6 @@
 # QuoteRatePilot
 
-A Next.js App Router website for independent US auto and home insurance education and transparent provider referrals. Built for a Render Node.js web service at **https://quoteratepilot.onrender.com/**. No public deployment has been performed.
+A Next.js App Router website for independent US auto and home insurance education and transparent provider referrals. Built for a Render Node.js web service at **https://quoteratepilots.onrender.com/**.
 
 ## Run locally
 

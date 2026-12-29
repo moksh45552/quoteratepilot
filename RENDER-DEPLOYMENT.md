@@ -9,7 +9,7 @@ The source is configured for a Node.js web service. No Render resource was creat
 5. Use `/api/health` for the health check. It returns `{"status":"ok","service":"QuoteRatePilot"}` and an `X-Robots-Tag: noindex, nofollow` header. `/api/health/` also works.
 6. Set the public site name and URL to the values in `.env.example`. Set `CONTACT_EMAIL` to a real monitored address. Provider variables have the supplied defaults; override only with approved destinations.
 7. Render supplies `PORT`. The start command binds `0.0.0.0`; no persistent disk or database is needed.
-8. Verify the assigned subdomain is actually `quoteratepilot.onrender.com`. If it is unavailable, resolve the domain before launch and update the configuration; do not publish incorrect canonicals.
+8. Verify the assigned subdomain is actually `quoteratepilots.onrender.com`. If it is unavailable, resolve the domain before launch and update the configuration; do not publish incorrect canonicals.
 9. Repeat the route, health, metadata, link and analytics checks against the live service. Check build/runtime logs and the four external mappings without submitting test leads.
 
 Node 24.x is pinned in `package.json`; the Blueprint selects 24.24.0, the locally verified version. Public environment values are compiled into the client bundle and require a rebuild when changed. `CONTACT_EMAIL` appears in static HTML and also requires a rebuild.

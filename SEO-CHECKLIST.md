@@ -2,7 +2,7 @@
 
 - All published routes come from one typed registry; drafts are excluded and return 404.
 - A consistent trailing slash is applied to content pages; resource files and the health API retain their natural URLs.
-- Canonicals, sitemap, social metadata and JSON-LD resolve to `https://quoteratepilot.onrender.com/` by default.
+- Canonicals, sitemap, social metadata and JSON-LD resolve to `https://quoteratepilots.onrender.com/` by default.
 - Educational content is rendered into initial HTML. The calculators and small navigation/selector controls hydrate on the client.
 - The root graph declares an Organization and WebSite; pages add breadcrumbs and Article, WebPage or WebApplication entities as appropriate. Organization authorship is transparent. No reviews, ratings, insurer identity, local offices or price offers are invented.
 - FAQ schema appears only on the homepage, where the full FAQ is visible. Rich result appearance is not promised.

@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 const site = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://quoteratepilot.onrender.com"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://quoteratepilots.onrender.com"
 ).replace(/\/$/, "");
 const audit = JSON.parse(readFileSync("reports/site-audit.json", "utf8"));
 const urlList = audit.pages.map((page) => page.canonical);

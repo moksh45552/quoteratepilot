@@ -11,6 +11,6 @@ services:
       - key: NODE_VERSION
         value: 24.24.0
       - key: NEXT_PUBLIC_SITE_URL
-        value: https://quoteratepilot.onrender.com
+        value: https://quoteratepilots.onrender.com
       - key: NEXT_PUBLIC_SITE_NAME
         value: QuoteRatePilot
