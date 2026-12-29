@@ -14,6 +14,6 @@ The source is configured for a Node.js web service. No Render resource was creat
 
 Node 24.x is pinned in `package.json`; the Blueprint selects 24.24.0, the locally verified version. Public environment values are compiled into the client bundle and require a rebuild when changed. `CONTACT_EMAIL` appears in static HTML and also requires a rebuild.
 
-The Blueprint disables automatic deploys. Initial Blueprint creation itself deploys, so perform it only after authorization. No plan is hardcoded; choose an available service plan appropriate for the site's measured workload. Free service sleep behavior and cold starts, where applicable to the chosen plan, can affect real performance. The code reduces build workers to two and statically generates educational pages.
+The Blueprint enables deploys on each commit to the linked branch. Initial Blueprint creation itself deploys, so perform it only after authorization. No plan is hardcoded; choose an available service plan appropriate for the site's measured workload. Free service sleep behavior and cold starts, where applicable to the chosen plan, can affect real performance. The code reduces build workers to two and statically generates educational pages.
 
 The Blueprint structure was prepared using [Render's current reference](https://render.com/docs/blueprint-spec). Validate with the current schema and, if available, `render blueprints validate render.yaml` before creating the service. No claim of a successful hosted deployment is made by a passing local build.
