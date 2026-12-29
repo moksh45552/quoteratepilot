@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Header, Footer, JsonLd } from "@/components/shared";
 import { site, absolute } from "@/config/site";
 import "./globals.css";
@@ -36,6 +37,10 @@ export const metadata: Metadata = {
     ],
   },
   twitter: { card: "summary_large_image", images: ["/opengraph-image"] },
+  verification: {
+    google: "TGqK8HZBHzminhb70Hg7nQiZJkJS_flm7lBtSXnvIXY",
+    other: { "msvalidate.01": "9CE97FEBFD36EA40A7786A3EE264E50B" },
+  },
   icons: { icon: "/icon.svg" },
   manifest: "/manifest.webmanifest",
 };
@@ -53,6 +58,15 @@ export default function RootLayout({
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <Script
+          id="qrp-gtm-init"
+          strategy="afterInteractive"
+        >{`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`}</Script>
+        <Script
+          id="qrp-gtm"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-TZNQJW9P"
+          strategy="afterInteractive"
+        />
         <AnalyticsProvider />
         <JsonLd
           data={{
